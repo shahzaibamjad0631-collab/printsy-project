@@ -30,7 +30,7 @@ tl.to('.ld-logo',{opacity:1,y:0,duration:.3,ease:'power3.out'},0.1)
 let n=0;
 const ni=setInterval(()=>{
   n=Math.min(n+Math.floor(Math.random()*6+2),99);
-  document.getElementById('ldnum').textContent=n+'%';
+  const ln=document.getElementById('ldnum'); if(!ln){clearInterval(ni);return;} ln.textContent=n+'%';
   if(n>=99)clearInterval(ni);
 },40);
 
@@ -120,8 +120,8 @@ function initAnimations(){
           onComplete: () => {
             // Bounce effect on complete
             gsap.fromTo(el,
-              {scale: 1.15, color: '#0A1628'},
-              {scale: 1, color: '#0A1628', duration: .5, ease: 'elastic.out(1,.4)'}
+              {scale: 1.15},
+              {scale: 1, duration: .5, ease: 'elastic.out(1,.4)'}
             );
           }
         });
@@ -518,10 +518,10 @@ document.querySelectorAll('.srv-c,.dig-c,.pr-c,.ts-c').forEach(card => {
     const y = ((e.clientY - r.top) / r.height * 100).toFixed(1);
     card.style.setProperty('--mx', x + '%');
     card.style.setProperty('--my', y + '%');
-    card.style.background = `radial-gradient(circle at ${x}% ${y}%, rgba(212,160,23,.07) 0%, transparent 50%), var(--navy2)`;
+    card.style.backgroundImage = `radial-gradient(circle at ${x}% ${y}%, rgba(212,160,23,.08) 0%, transparent 50%)`;
   });
   card.addEventListener('mouseleave', e => {
-    card.style.background = '';
+    card.style.backgroundImage = '';
   });
 });
 
