@@ -282,6 +282,8 @@ function initLightbox() {
       sub: sub ? sub.textContent : ''
     });
     
+    if (item.dataset.lbBound) return;   // bind once — re-init used to stack listeners and leave the image invisible
+    item.dataset.lbBound = '1';
     item.addEventListener('click', (e) => {
       e.stopPropagation();
       lbOpen(parseInt(item.getAttribute('data-lb-idx')));
@@ -303,7 +305,7 @@ function lbOpen(idx) {
   lb.classList.add('open');
   document.body.style.overflow = 'hidden';
   
-  gsap.from(img, {scale:.85, opacity:0, duration:.4, ease:'back.out(1.7)'});
+  gsap.fromTo(img, {scale:.85, opacity:0, x:0}, {scale:1, opacity:1, x:0, duration:.4, ease:'back.out(1.7)', overwrite:true});
 }
 
 function lbNav(dir) {
