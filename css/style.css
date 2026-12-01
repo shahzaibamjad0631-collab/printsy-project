@@ -62,9 +62,9 @@ nav.sc{background:rgba(10,22,40,.96);backdrop-filter:blur(28px);-webkit-backdrop
 .h-bg{position:absolute;inset:0;z-index:0}
 .h-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s cubic-bezier(.4,0,.2,1)}
 .h-slide.on{opacity:.18}
-.h-slide:nth-child(1){background-image:url('../images/hero-slide-1.jpg')}
-.h-slide:nth-child(2){background-image:url('../images/hero-slide-2.jpg')}
-.h-slide:nth-child(3){background-image:url('../images/hero-slide-3.jpg')}
+.h-slide:nth-child(1){background-image:url('../images/hero-slide-1.webp')}
+.h-slide:nth-child(2){background-image:url('../images/hero-slide-2.webp')}
+.h-slide:nth-child(3){background-image:url('../images/hero-slide-3.webp')}
 
 
 
@@ -274,7 +274,7 @@ nav.sc{background:rgba(10,22,40,.96);backdrop-filter:blur(28px);-webkit-backdrop
 .why-img-bx::before{content:'';position:absolute;inset:-3px;border-radius:27px;background:conic-gradient(from 0deg,transparent 0%,var(--gold) 12%,transparent 24%);animation:rotBdr 5s linear infinite;opacity:.35;z-index:0}
 .why-img-bx::after{content:'';position:absolute;inset:1px;border-radius:22px;background:rgba(255,255,255,.02);z-index:1}
 @keyframes rotBdr{to{transform:rotate(360deg)}}
-.why-img-real{position:absolute;inset:2px;border-radius:21px;background-image:url('../images/service-custom-design.jpg');background-size:cover;background-position:center;z-index:2}
+.why-img-real{position:absolute;inset:2px;border-radius:21px;background-image:url('../images/service-custom-design.webp');background-size:cover;background-position:center;z-index:2}
 .why-img-ov{position:absolute;inset:2px;border-radius:21px;background:rgba(10,22,40,.35);z-index:3}
 .why-bdg{position:absolute;bottom:-26px;right:-26px;background:var(--gold);border-radius:18px;padding:24px 30px;text-align:center;z-index:4}
 .why-bn{font-family:var(--fd);font-size:48px;font-weight:900;color:var(--navy);line-height:1}
@@ -290,11 +290,11 @@ nav.sc{background:rgba(10,22,40,.96);backdrop-filter:blur(28px);-webkit-backdrop
 /* ── PORTFOLIO ── */
 .port-grid{display:none}
 .pc{border-radius:18px;overflow:hidden;position:relative;cursor:pointer;background-size:cover;background-position:center;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
-.pc.p1{grid-column:span 7;background-image:url('../images/service-business-cards.jpg')}
-.pc.p2{grid-column:span 5;background-image:url('../images/service-flyers.jpg')}
-.pc.p3{grid-column:span 4;background-image:url('../images/service-custom-design.jpg')}
-.pc.p4{grid-column:span 4;background-image:url('../images/service-banners.jpg')}
-.pc.p5{grid-column:span 4;background-image:url('../images/service-brochures.jpg')}
+.pc.p1{grid-column:span 7;background-image:url('../images/service-business-cards.webp')}
+.pc.p2{grid-column:span 5;background-image:url('../images/service-flyers.webp')}
+.pc.p3{grid-column:span 4;background-image:url('../images/service-custom-design.webp')}
+.pc.p4{grid-column:span 4;background-image:url('../images/service-banners.webp')}
+.pc.p5{grid-column:span 4;background-image:url('../images/service-brochures.webp')}
 .pc:hover{transform:scale(.965)}
 .pc-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,22,40,.92) 0%,rgba(10,22,40,.2) 60%,transparent 100%);opacity:0;transition:opacity .45s;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;backdrop-filter:blur(2px)}
 .pc:hover .pc-ov{opacity:1}
@@ -825,9 +825,9 @@ body.inner-page{background:var(--cream)}
 .srv-c,.srv-c *{text-decoration:none}
 .sc-ind{display:none}
 /* hero slideshow: slides come after 3 orbs + canvas inside .h-bg */
-.h-slide:nth-child(5){background-image:url('../images/hero-slide-1.jpg')}
-.h-slide:nth-child(6){background-image:url('../images/hero-slide-2.jpg')}
-.h-slide:nth-child(7){background-image:url('../images/hero-slide-3.jpg')}
+.h-slide:nth-child(5){background-image:url('../images/hero-slide-1.webp')}
+.h-slide:nth-child(6){background-image:url('../images/hero-slide-2.webp')}
+.h-slide:nth-child(7){background-image:url('../images/hero-slide-3.webp')}
 body.inner-page .h-badge{opacity:1}
 .inner-hero .h-badge{margin-bottom:24px}
 /* hero image: clearer on the right, solid behind text on small screens */
@@ -837,3 +837,5 @@ body.inner-page .h-badge{opacity:1}
 .bgh{background:transparent!important;animation:none!important;border:1.5px solid var(--ink)!important;color:var(--ink)!important}
 .bgh:hover{background:var(--ink)!important;color:#fff!important}
 .port-tab.active,.port-tab.active:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+
+@media(max-width:768px){.feature-grid{grid-template-columns:1fr;gap:18px}}
