@@ -839,3 +839,5 @@ body.inner-page .h-badge{opacity:1}
 .port-tab.active,.port-tab.active:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
 
 @media(max-width:768px){.feature-grid{grid-template-columns:1fr;gap:18px}}
+.content-block a,.faq a{color:var(--gold-dk);text-decoration:underline;text-underline-offset:3px}
+.sec-dark .faq a{color:var(--gold2)}
